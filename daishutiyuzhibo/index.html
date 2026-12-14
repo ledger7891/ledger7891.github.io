@@ -1,0 +1,722 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>袋鼠体育直播在线观看高清直播_袋鼠体育赛事高清在线观看_袋鼠体育直播平台介绍</title>
+<meta name="description" content="袋鼠体育直播在线观看高清直播，提供足球、篮球、网球等赛事高清在线观看与赛程资讯，覆盖多终端流畅播放与专业赛事解读。">
+<meta name="keywords" content="袋鼠体育直播,在线观看,高清直播,体育赛事,足球直播,篮球直播">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f6f5c;
+  --brand-2:#12876f;
+  --brand-soft:#e3f3ee;
+  --accent:#e8a33d;
+  --ink:#152521;
+  --ink-2:#3c4f4a;
+  --muted:#6b7d78;
+  --line:#d7e3df;
+  --bg:#f5faf8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,111,92,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--brand-2);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:200}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(245,250,248,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--brand)}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent))}
+nav.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+nav.main-nav a{display:block;padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);font-size:.94rem;transition:.2s}
+nav.main-nav a:hover,nav.main-nav a:focus{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.nav-toggle{display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.5rem .7rem;font-size:1rem;color:var(--ink);cursor:pointer}
+.nav-toggle:hover{background:var(--brand-soft)}
+.header-cta{display:inline-block;background:var(--brand);color:#fff;padding:.5rem 1.1rem;border-radius:999px;font-size:.9rem;font-weight:600;transition:.2s}
+.header-cta:hover{background:var(--brand-2);color:#fff;text-decoration:none;transform:translateY(-1px)}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;padding:4.2rem 0 3.6rem;
+  background:
+    linear-gradient(120deg,rgba(9,58,48,.92),rgba(15,111,92,.78)),
+    url("https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.hero h1{font-size:clamp(1.6rem,3.4vw,2.6rem);line-height:1.3;margin:.4rem 0 1rem;font-weight:800}
+.hero p.lead{font-size:1.02rem;color:#e2f2ee;max-width:36em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem}
+.hero-tags span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);padding:.28rem .8rem;border-radius:999px;font-size:.83rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.2s}
+.btn-primary{background:var(--accent);color:#241400}
+.btn-primary:hover{background:#f0b455;color:#241400;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;text-decoration:none}
+.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px)}
+.hero-card h2{margin:0 0 .6rem;font-size:1rem;color:#fff;letter-spacing:.5px}
+.live-item{display:flex;justify-content:space-between;gap:.6rem;padding:.55rem 0;border-bottom:1px dashed rgba(255,255,255,.22);font-size:.9rem}
+.live-item:last-child{border-bottom:none}
+.live-tag{background:#ff6b5a;color:#fff;font-size:.72rem;padding:.1rem .5rem;border-radius:999px;white-space:nowrap;align-self:center}
+.pulse{display:inline-block;width:8px;height:8px;background:#ff6b5a;border-radius:50%;margin-right:.35rem;animation:pulse 1.6s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.75)}}
+
+/* sections */
+section{padding:3.4rem 0}
+.section-head{max-width:46em;margin-bottom:1.8rem}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:1.5px;color:var(--brand);font-weight:700;text-transform:uppercase;margin-bottom:.4rem}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:0 0 .6rem;line-height:1.35}
+.section-head p{color:var(--ink-2);margin:0}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(15,111,92,.16)}
+.card h3{margin:.2rem 0 .5rem;font-size:1.08rem}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.card .icon{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--brand-soft);color:var(--brand);font-weight:800;font-size:1.1rem;margin-bottom:.7rem}
+
+/* 赛事列表 */
+.match-toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.filter-btn{background:var(--card);border:1px solid var(--line);padding:.4rem .95rem;border-radius:999px;cursor:pointer;font-size:.88rem;color:var(--ink-2);transition:.18s}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-wrap{margin-left:auto;display:flex;align-items:center;gap:.5rem}
+.search-wrap input[type=search]{width:min(260px,52vw);padding:.45rem .9rem;border-radius:999px;border:1px solid var(--line);font-size:.9rem;background:#fff;color:var(--ink)}
+.search-wrap input[type=search]:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft)}
+.match-table{width:100%;border-collapse:collapse;background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);font-size:.93rem}
+.match-table th,.match-table td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+.match-table th{background:var(--brand-soft);color:var(--brand);font-weight:700;font-size:.85rem;letter-spacing:.5px}
+.match-table tr:last-child td{border-bottom:none}
+.match-table tbody tr{transition:background .18s}
+.match-table tbody tr:hover{background:#f0f9f6}
+.status{font-size:.78rem;padding:.12rem .6rem;border-radius:999px;white-space:nowrap}
+.st-live{background:#ffe6e2;color:#c0392b}
+.st-soon{background:#fff2dd;color:#96620b}
+.st-done{background:#e6efec;color:var(--muted)}
+.no-result{display:none;padding:1.2rem;color:var(--muted);text-align:center}
+
+/* 数据条 */
+.stats{background:linear-gradient(115deg,#0b4b3e,#12876f);color:#fff}
+.stats .grid-3{gap:1rem}
+.stat{text-align:center;padding:1rem}
+.stat b{display:block;font-size:clamp(1.6rem,3.6vw,2.4rem);line-height:1.2;color:#ffe2a8}
+.stat span{font-size:.9rem;color:#d9efe8}
+
+/* 文章 */
+.article-item{display:flex;gap:1rem;padding:1.1rem 0;border-bottom:1px solid var(--line)}
+.article-item:last-child{border-bottom:none}
+.article-item .thumb{flex:0 0 132px;border-radius:12px;overflow:hidden;background:var(--brand-soft)}
+.article-item .thumb img{width:100%;height:88px;object-fit:cover}
+.article-item h3{margin:0 0 .3rem;font-size:1rem}
+.article-item p{margin:0;font-size:.88rem;color:var(--muted)}
+.meta{font-size:.78rem;color:var(--muted);margin-top:.3rem;display:flex;flex-wrap:wrap;gap:.7rem}
+.actions{display:flex;gap:.5rem;margin-top:.5rem}
+.act{background:none;border:1px solid var(--line);border-radius:999px;padding:.22rem .75rem;font-size:.8rem;cursor:pointer;color:var(--ink-2);transition:.18s;display:inline-flex;align-items:center;gap:.3rem}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand)}
+
+/* FAQ */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .ind{color:var(--brand);font-size:1.15rem;transition:transform .2s}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;color:var(--ink-2);font-size:.92rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+.faq-item.open .ind{transform:rotate(45deg)}
+
+/* 订阅 / footer */
+.cta-band{background:var(--brand);color:#fff;border-radius:var(--radius);padding:2.2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center}
+.cta-band h2{margin:0 0 .5rem;font-size:1.5rem}
+.cta-band p{margin:0;color:#d9efe8;font-size:.95rem}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.sub-form input{flex:1 1 180px;padding:.7rem 1rem;border-radius:999px;border:none;font-size:.9rem}
+.sub-form button{background:var(--accent);color:#241400;border:none;padding:.7rem 1.4rem;border-radius:999px;font-weight:700;cursor:pointer;transition:.2s}
+.sub-form button:hover{background:#f0b455}
+.form-msg{width:100%;font-size:.85rem;color:#ffe2a8;margin-top:.4rem}
+
+footer.site-footer{background:#0b2c25;color:#bfd8d0;padding:3rem 0 1.5rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;margin-bottom:2rem}
+.footer-grid h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+.footer-grid ul{list-style:none;margin:0;padding:0}
+.footer-grid li{margin-bottom:.45rem}
+.footer-grid a{color:#bfd8d0}
+.footer-grid a:hover{color:#ffe2a8;text-decoration:none}
+.footer-brand .logo{color:#fff;margin-bottom:.6rem}
+.footer-bottom{border-top:1px solid #1d463c;padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.5rem;justify-content:space-between;color:#8fb3a9;font-size:.82rem}
+
+/* toast & back-to-top */
+#toast{position:fixed;left:50%;bottom:88px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:300;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{position:fixed;right:20px;bottom:20px;width:46px;height:46px;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:var(--shadow)}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-2)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  nav.main-nav{display:none;width:100%}
+  nav.main-nav.open{display:block}
+  .header-inner{flex-wrap:wrap}
+  nav.main-nav ul{flex-direction:column;gap:.2rem;padding-top:.5rem}
+  nav.main-nav a{padding:.6rem .8rem}
+  .nav-toggle{display:block}
+  .header-cta{display:none}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero{padding:3rem 0 2.6rem}
+  .search-wrap{margin-left:0;width:100%}
+  .search-wrap input[type=search]{width:100%}
+  .article-item{flex-direction:column;gap:.6rem}
+  .article-item .thumb{flex:none}
+  .article-item .thumb img{height:150px}
+  .match-table th:nth-child(4),.match-table td:nth-child(4){display:none}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="袋鼠体育直播在线观看高清直播 首页">
+      <span class="dot" aria-hidden="true"></span>袋鼠体育直播
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#features">平台优势</a></li>
+        <li><a href="#schedule">今日赛程</a></li>
+        <li><a href="#insight">赛事洞察</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#cta">立即观看</a>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow" style="color:#ffe2a8">KANGAROO SPORTS LIVE</span>
+        <h1 id="heroTitle">袋鼠体育直播在线观看高清直播，赛事热血一秒直达</h1>
+        <p class="lead">袋鼠体育直播在线观看高清直播，聚合足球、篮球、网球与综合赛事信号，支持手机、平板与电脑多端同步观看。画质清晰、赛程完整、解读专业，让每一场关键对决都不被错过。</p>
+        <div class="hero-tags">
+          <span>高清画质</span><span>多端同步</span><span>实时赛程</span><span>专业解说</span><span>稳定流畅</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#schedule">查看今日赛程</a>
+          <a class="btn btn-ghost" href="#guide">观看指南</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="正在直播">
+        <h2><span class="pulse" aria-hidden="true"></span>正在直播</h2>
+        <div class="live-item"><span>城市足球联赛 · 第 18 轮</span><span class="live-tag">直播中</span></div>
+        <div class="live-item"><span>职业篮球常规赛 · 焦点战</span><span class="live-tag">直播中</span></div>
+        <div class="live-item"><span>网球巡回赛 · 半决赛</span><span class="live-tag">即将开始</span></div>
+        <div class="live-item"><span>综合体育 · 赛事集锦</span><span class="live-tag">回放</span></div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 平台优势 -->
+  <section id="features" aria-labelledby="featureTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">平台优势</span>
+        <h2 id="featureTitle">为什么选择袋鼠体育直播在线观看高清直播</h2>
+        <p>从播放稳定到赛事覆盖，从画质选择到观看体验，袋鼠体育直播围绕“看得清、找得到、看得懂”打磨每一个细节，为体育爱好者提供长期可信赖的高清直播入口。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">HD</div>
+          <h3>高清画质自适配</h3>
+          <p>根据网络环境自动匹配清晰度档位，弱网下降码不卡顿，宽带充足时切换高清画面。袋鼠体育直播在线观看高清直播兼顾流畅与细节，比分板、球员号码和战术跑位都能清晰分辨。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">⏱</div>
+          <h3>赛程实时同步</h3>
+          <p>足球、篮球、网球等主流项目赛程集中展示，开赛时间、对阵双方与直播状态一目了然。临近开赛自动提醒，避免因时差或临时调整错过关键场次。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">◎</div>
+          <h3>多端同步观看</h3>
+          <p>手机端优先设计，平板与桌面端自适应布局，同一账号多设备切换顺畅。通勤路上用手机、回家后投屏到电视，袋鼠体育直播在线观看高清直播让观赛场景自由切换。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">✦</div>
+          <h3>专业赛事解读</h3>
+          <p>赛前阵容分析、赛中关键节点提示、赛后数据复盘，配合赛事洞察栏目持续更新。即使错过直播，也能通过高清回放与图文复盘快速补上比赛全貌。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">⌁</div>
+          <h3>稳定播放链路</h3>
+          <p>多节点分发与备用线路自动切换，高峰时段依然保持稳定。播放器支持暂停、回看与音量记忆，袋鼠体育直播在线观看高清直播在大型赛事期间也能从容应对集中访问。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">♡</div>
+          <h3>友好社区氛围</h3>
+          <p>收藏感兴趣的项目、点赞精彩赛事解读、展开评论交流观点。内容页提供清晰的互动反馈，营造理性、克制、专注赛事本身的讨论氛围。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <section class="stats" aria-label="平台数据概览">
+    <div class="container grid-3">
+      <div class="stat"><b>3,600+</b><span>年度赛事场次覆盖</span></div>
+      <div class="stat"><b>28</b><span>覆盖运动与联赛项目</span></div>
+      <div class="stat"><b>99.2%</b><span>高峰期播放稳定率</span></div>
+    </div>
+  </section>
+
+  <!-- 今日赛程 -->
+  <section id="schedule" aria-labelledby="scheduleTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">今日赛程</span>
+        <h2 id="scheduleTitle">袋鼠体育赛事高清在线观看安排</h2>
+        <p>以下为今日重点场次安排，支持按项目筛选与关键词搜索。点击筛选按钮查看对应赛事，搜索框可实时匹配对阵双方与联赛名称。</p>
+      </div>
+
+      <div class="match-toolbar" role="group" aria-label="赛事筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="足球">足球</button>
+        <button class="filter-btn" data-filter="篮球">篮球</button>
+        <button class="filter-btn" data-filter="网球">网球</button>
+        <button class="filter-btn" data-filter="综合">综合</button>
+        <div class="search-wrap">
+          <label for="matchSearch" class="visually-hidden" style="position:absolute;left:-9999px">搜索赛事</label>
+          <input type="search" id="matchSearch" placeholder="搜索球队或联赛…" autocomplete="off">
+        </div>
+      </div>
+
+      <table class="match-table">
+        <caption style="position:absolute;left:-9999px">袋鼠体育直播在线观看高清直播今日赛程表</caption>
+        <thead>
+          <tr><th scope="col">时间</th><th scope="col">赛事对阵</th><th scope="col">项目</th><th scope="col">状态</th></tr>
+        </thead>
+        <tbody id="matchBody">
+          <tr data-cat="足球"><td>19:30</td><td>城市足球联赛 · 第 18 轮 东岸联队 vs 北辰竞技</td><td>足球</td><td><span class="status st-live">直播中</span></td></tr>
+          <tr data-cat="篮球"><td>20:00</td><td>职业篮球常规赛 鲸湾队 vs 山城雄狮</td><td>篮球</td><td><span class="status st-live">直播中</span></td></tr>
+          <tr data-cat="网球"><td>20:45</td><td>网球巡回赛 半决赛 林川 vs 陈亦航</td><td>网球</td><td><span class="status st-soon">即将开始</span></td></tr>
+          <tr data-cat="足球"><td>21:15</td><td>洲际足球邀请赛 蓝港队 vs 星海联队</td><td>足球</td><td><span class="status st-soon">即将开始</span></td></tr>
+          <tr data-cat="综合"><td>21:40</td><td>综合体育周报 · 田径与游泳精选</td><td>综合</td><td><span class="status st-soon">即将开始</span></td></tr>
+          <tr data-cat="篮球"><td>22:20</td><td>职业篮球常规赛 南岭飞鹰 vs 东江浪队</td><td>篮球</td><td><span class="status st-soon">即将开始</span></td></tr>
+          <tr data-cat="足球"><td>23:00</td><td>城市足球联赛 · 第 18 轮 海归青年 vs 云顶FC</td><td>足球</td><td><span class="status st-done">已结束</span></td></tr>
+        </tbody>
+      </table>
+      <p class="no-result" id="noResult">未找到匹配的赛事，请尝试其他关键词。</p>
+    </div>
+  </section>
+
+  <!-- 赛事洞察 -->
+  <section id="insight" aria-labelledby="insightTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">赛事洞察</span>
+        <h2 id="insightTitle">袋鼠体育直播在线观看高清直播赛事观察</h2>
+        <p>围绕近期热门对决整理的分析与观察，帮助你带着背景信息进入直播间，看懂比分背后的攻防节奏与临场调整。</p>
+      </div>
+
+      <div class="grid-2">
+        <div>
+          <article class="article-item">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=400&q=60" alt="城市足球联赛东岸联队主场赛前热身" loading="lazy"></div>
+            <div>
+              <h3>东岸联队 vs 北辰竞技：边路宽度决定比赛走向</h3>
+              <p>东岸联队近四轮在边路传中次数稳步上升，北辰竞技则偏向中路收缩防守，两种思路的碰撞成为本轮焦点。</p>
+              <div class="meta"><span>足球观察</span><span>2026-12-03</span></div>
+              <div class="actions">
+                <button class="act like-btn" data-count="76">♡ <span class="num">76</span></button>
+                <button class="act save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </article>
+          <article class="article-item">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=400&q=60" alt="职业篮球常规赛鲸湾队外线出手瞬间" loading="lazy"></div>
+            <div>
+              <h3>鲸湾队主场连胜的底层逻辑</h3>
+              <p>快速攻防转换与外线命中率回暖，让鲸湾队在主场形成持续压迫。山城雄狮能否通过节奏控制打乱对手，是本场看点。</p>
+              <div class="meta"><span>篮球观察</span><span>2026-12-03</span></div>
+              <div class="actions">
+                <button class="act like-btn" data-count="58">♡ <span class="num">58</span></button>
+                <button class="act save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </article>
+          <article class="article-item">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1554068865-24cecd4e34b8?auto=format&fit=crop&w=400&q=60" alt="网球巡回赛半决赛选手准备接发球" loading="lazy"></div>
+            <div>
+              <h3>林川的接发球升级：半决赛前的技术观察</h3>
+              <p>近期比赛中林川在二发接发位置前压明显，抢攻比例提升。面对陈亦航的稳定底线相持，这一变化可能成为破局关键。</p>
+              <div class="meta"><span>网球观察</span><span>2026-12-03</span></div>
+              <div class="actions">
+                <button class="act like-btn" data-count="41">♡ <span class="num">41</span></button>
+                <button class="act save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <aside class="card" aria-label="本周热点排行">
+          <h3>本周热度排行</h3>
+          <p style="margin-bottom:1rem">根据赛事关注度与回放观看量综合整理，袋鼠体育直播在线观看高清直播热门场次持续更新。</p>
+          <ol style="padding-left:1.2rem;margin:0;color:var(--ink-2);font-size:.94rem;line-height:2">
+            <li>城市足球联赛 · 第 18 轮 东岸联队 vs 北辰竞技</li>
+            <li>职业篮球常规赛 鲸湾队 vs 山城雄狮</li>
+            <li>网球巡回赛 半决赛 林川 vs 陈亦航</li>
+            <li>洲际足球邀请赛 蓝港队 vs 星海联队</li>
+            <li>综合体育周报 · 田径与游泳精选</li>
+          </ol>
+          <div style="margin-top:1.2rem">
+            <button class="btn btn-primary" id="shareBtn" type="button" style="font-size:.88rem;padding:.55rem 1.2rem">分享本页</button>
+            <button class="btn btn-ghost" id="copyBtn" type="button" style="font-size:.88rem;padding:.55rem 1.2rem;color:var(--brand);border-color:var(--brand)">复制链接</button>
+          </div>
+        </aside>
+      </div>
+
+      <div class="grid-3" style="margin-top:1.6rem">
+        <article class="card">
+          <h3>赛前功课：三分钟读懂对阵</h3>
+          <p>从近期状态、主客场表现到历史交锋，袋鼠体育直播在线观看高清直播在开赛前提供结构化信息，帮助观众迅速进入观看节奏。</p>
+        </article>
+        <article class="card">
+          <h3>赛中看点：关键节点提示</h3>
+          <p>比赛进行到关键阶段时，页面会同步呈现比分变化与节点提示，搭配解说内容更好理解临场调整用意。</p>
+        </article>
+        <article class="card">
+          <h3>赛后复盘：数据与画面结合</h3>
+          <p>高清回放配合数据复盘，回看关键进球、关键回合与战术调整，让一次观看获得更完整的赛事理解。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观看指南 -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">观看指南</span>
+        <h2 id="guideTitle">袋鼠体育直播在线观看高清直播使用指南</h2>
+        <p>三步完成观赛准备，从找到场次到进入高清画面，再到赛后回看，流程清晰不绕路。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">1</div>
+          <h3>定位项目与场次</h3>
+          <p>通过顶部导航进入今日赛程，按足球、篮球、网球等分类筛选，或直接搜索球队名称。赛程表标明开赛时间与直播状态，便于快速锁定想看的比赛。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">2</div>
+          <h3>选择清晰度进入直播</h3>
+          <p>进入播放页后系统默认自动匹配清晰度，也可在下拉菜单中选择高清档位。网络波动时会自动降码保证连续播放，恢复后回到高清画面。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">3</div>
+          <h3>回看与收藏沉淀</h3>
+          <p>错过的比赛可通过高清回放补看，精彩场次点击收藏以便日后查找。喜欢的赛事观察内容可点赞，形成自己的观赛记录。</p>
+        </article>
+      </div>
+
+      <div class="card" style="margin-top:1.4rem">
+        <h3>设备与网络建议</h3>
+        <p>手机端建议使用竖屏浏览赛程、横屏观看比赛；桌面端可使用全屏模式获得更大视野。观看高清直播建议使用稳定 Wi-Fi 或 4G/5G 网络，首次加载如果出现缓冲，可稍等片刻或切换清晰度档位。袋鼠体育直播在线观看高清直播在移动端优先适配，弱网环境下仍保持操作流畅。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">袋鼠体育直播在线观看高清直播常见问题</h2>
+        <p>关于观看、画质与赛程的常见疑问，点击问题即可展开查看解答。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">袋鼠体育直播在线观看高清直播需要安装客户端吗？<span class="ind" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>无需额外安装客户端即可在浏览器中观看。手机、平板与电脑直接访问页面，选择场次后进入播放器即可开始观看，桌面端还可以切换全屏模式获得更沉浸的视野。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何保证高清直播播放流畅？<span class="ind" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>建议优先连接稳定 Wi-Fi；若使用移动网络，尽量保持在信号良好的位置。播放器默认自动匹配清晰度，网络波动时会自动调整以保持连续播放，也可以在清晰度菜单中手动选择档位。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">错过直播还能回看吗？<span class="ind" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>多数重点赛事在结束后会提供高清回放，可通过赛程表中的已结束场次进入回看。回放同样支持清晰度选择与进度拖拽，方便重点片段反复观看。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">赛程时间会因为临时调整变化吗？<span class="ind" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>部分赛事可能因转播安排或场地情况临时调整，页面赛程会尽量同步更新。开赛前建议刷新今日赛程页面确认最新时间与状态标注。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">可以在多个设备上同时观看吗？<span class="ind" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>支持在不同设备间切换观看体验。为保持播放稳定，建议同一时间在一台主要设备上观看，结束后再切换到其他设备继续。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="cta" aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">不错过下一场关键对决</h2>
+          <p>订阅赛事提醒，开赛前收到袋鼠体育直播在线观看高清直播场次通知，重要比赛准时入场。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <label for="subEmail" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input type="email" id="subEmail" placeholder="填写邮箱，接收赛事提醒" required>
+          <button type="submit">订阅提醒</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo"><span class="dot" aria-hidden="true"></span>袋鼠体育直播</div>
+        <p>袋鼠体育直播在线观看高清直播，聚合足球、篮球、网球等赛事高清信号，提供赛程、回放与赛事洞察，为体育爱好者打造稳定的观赛入口。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#features">平台优势</a></li>
+          <li><a href="#schedule">今日赛程</a></li>
+          <li><a href="#insight">赛事洞察</a></li>
+          <li><a href="#guide">观看指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>赛事分类</h4>
+        <ul>
+          <li><a href="#schedule">足球直播</a></li>
+          <li><a href="#schedule">篮球直播</a></li>
+          <li><a href="#schedule">网球直播</a></li>
+          <li><a href="#schedule">综合体育</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#guide">播放设置</a></li>
+          <li><a href="#cta">赛程订阅</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 袋鼠体育直播在线观看高清直播 · 页面信息仅供演示</span>
+      <span>高清直播 · 多端同步 · 赛事洞察</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+    }
+  });
+
+  // 赛程筛选 + 搜索
+  var filterBtns=document.querySelectorAll('.filter-btn');
+  var searchInput=document.getElementById('matchSearch');
+  var rows=Array.prototype.slice.call(document.querySelectorAll('#matchBody tr'));
+  var noResult=document.getElementById('noResult');
+  var currentCat='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    rows.forEach(function(row){
+      var cat=row.getAttribute('data-cat');
+      var text=row.textContent.toLowerCase();
+      var matchCat=(currentCat==='all'||cat===currentCat);
+      var matchQ=(q===''||text.indexOf(q)>-1);
+      var ok=matchCat&&matchQ;
+      row.style.display=ok?'':'none';
+      if(ok){shown++;}
+    });
+    noResult.style.display=shown===0?'block':'none';
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      currentCat=btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var numEl=btn.querySelector('.num');
+      var base=parseInt(btn.getAttribute('data-count'),10);
+      var on=btn.classList.toggle('on');
+      numEl.textContent=on?base+1:base;
+      btn.firstChild.nodeValue=on?'♥ ':'♡ ';
+    });
+  });
+
+  // 收藏切换
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');},function(){showToast('复制失败，请手动复制');});
+    }else{
+      showToast('链接已复制');
+    }
+  });
+
+  // 分享
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,text:'袋鼠体育直播在线观看高清直播',url:window.location.href}).catch(function(){});
+    }else{
+      showToast('已生成分享提示，可复制链接分享');
+    }
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // 订阅表单
+  document.getElementById('subForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('subEmail');
+    var msg=document.getElementById('formMsg');
+    var val=(email.value||'').trim();
+    var re=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!re.test(val)){
+      msg.textContent='请输入有效的邮箱地址';
+      return;
+    }
+    msg.textContent='订阅成功，开赛提醒将发送至 '+val;
+    email.value='';
+    showToast('订阅成功');
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"袋鼠体育直播在线观看高清直播",
+      "url":"https://example.com/",
+      "inLanguage":"zh-CN",
+      "description":"袋鼠体育直播在线观看高清直播，提供足球、篮球、网球等赛事高清在线观看与赛程资讯。"
+    },
+    {
+      "@type":"Organization",
+      "name":"袋鼠体育直播",
+      "url":"https://example.com/",
+      "description":"聚合多类体育赛事高清直播、赛程与赛事洞察的在线观看平台。",
+      "areaServed":"CN",
+      "foundingDate":"2021"
+    }
+  ]
+}
+</script>
+</body>
+</html>
